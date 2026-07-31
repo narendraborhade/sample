@@ -15,15 +15,37 @@ body{
   align-items:center;
   justify-content:center;
 }
-.app{width:360px;padding:24px}
-h1{margin:0 0 16px;font-size:20px;text-align:center}
+.app{width:540px;padding:24px}
+h1{margin:0 0 16px;font-size:24px;text-align:center}
 .calculator{background:var(--panel);border-radius:12px;padding:16px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
-.display{background:rgba(255,255,255,0.03);padding:10px;border-radius:8px;min-height:64px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;margin-bottom:12px}
-.display .prev{color:var(--muted);font-size:13px}
-.display .current{font-size:28px;font-weight:600}
-.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-button{padding:14px;border-radius:8px;border:0;background:#0b1220;color:#e6eef8;font-size:16px;cursor:pointer}
-button:hover{opacity:0.95}
+.angle-mode{display:flex;gap:8px;margin-bottom:12px;justify-content:center}
+.mode-btn{
+  padding:8px 16px;
+  border-radius:6px;
+  border:2px solid var(--accent);
+  background:transparent;
+  color:var(--accent);
+  font-size:12px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+.mode-btn.active{
+  background:var(--accent);
+  color:#fff;
+}
+.mode-btn:hover{opacity:0.8}
+.display{background:rgba(255,255,255,0.03);padding:12px;border-radius:8px;min-height:72px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;margin-bottom:12px;word-wrap:break-word;word-break:break-all}
+.display .prev{color:var(--muted);font-size:12px;min-height:16px}
+.display .current{font-size:32px;font-weight:600}
+.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+button{padding:12px;border-radius:8px;border:0;background:#0b1220;color:#e6eef8;font-size:14px;font-weight:500;cursor:pointer;transition:all 0.2s}
+button:hover{opacity:0.95;transform:translateY(-1px)}
+button:active{transform:translateY(0)}
 button.equals{grid-column:span 2;background:var(--accent);font-weight:600}
 button.clear{background:#ef4444}
 button.del{background:#f59e0b}
+button.sci-btn{background:#8b5cf6;font-size:13px}
+button.sci-btn:hover{background:#a78bfa}
+button.paren-btn{background:#06b6d4;font-size:13px}
+button.paren-btn:hover{background:#22d3ee}
